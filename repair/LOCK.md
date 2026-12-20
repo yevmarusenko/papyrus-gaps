@@ -1,0 +1,27 @@
+# Decisions made before opening the two evaluation scrolls
+
+Recorded 20 December 2026 UTC. This is a local decision log, with no claim of external preregistration. The original 19 December plan is retained intact. Its SHA-256 is 9c3a3370f75926e77439029af5a910bc8980b8d944977bd7dff7bba2c61d271e.
+
+## Selection and separation
+
+PHerc0139 was the only scroll used for method development, including the larger mesh check. A separate data preparer used alignment, margin and geometric criteria to select regions across all three scrolls and checked images for source quality. This is a method holdout, with no claim that the preparer was blind to the images. The preparer noted a trace crossing empty space on PHerc0009B_b and locally ambiguous layers on PHerc0841_b. Those cases stay in the comparison. Treat PHerc0009B_b as a reference limitation even if an algorithm matches it well. Do not select a replacement. Report the two cases of each scroll separately, plus the equal-crop average of error against recorded coordinates.
+
+## Primary and secondary fits
+
+The initial normal-profile tracker and scan-gradient displacement both damaged the PHerc0139 baseline. A much smaller CT adjustment on top of the spacing method changed the two-crop development mean from 0.4649 to 0.4642 voxels, with inconsistent direction between patches. Before either evaluation scroll is scored, designate the spacing method as the main reconstruction. Also evaluate the originally planned CT contrast between the small adjustment and its exact same geometry control. Include the scan with all three axes reversed and the same real-scan selection scores. All results will be kept. The CT check is useful only if it adds evidence across both scrolls.
+
+Main comparator is a vectorized implementation of the three-point circular-arc Hermite curve in tifxyz-doctor 1.0.0. It uses the same two banks. This is a comparison with its curve formula only. The full program can refuse rows, change isolated vertices and handle other defect classes. Retain linear, two-point Hermite, natural cubic, smoothed Hermite and the unrefined polyharmonic fit. These extra controls were chosen before scoring the evaluation scrolls.
+
+Use the original protocol's gaps of width 2, 3, 4 and 5 on all four 11 × 11 evaluation regions. Apply each method to identical masked cells. Average the absolute normal distances in each band, then weight bands equally per crop, then crops equally per scroll. Compute Euclidean means likewise. Report each crop's p95 absolute normal distance at the site level. Report normal and Euclidean counts ≥4 separately. Check for disagreement of central-gradient normals at missing sites. This does not check every adjacent triangle or prove a winding ID.
+
+## Selective reporting
+
+Measure every comparator on the identical retained sites. Rank within each band for three separate 80% checks, retaining round(0.8 × vertex count), stable by site order. Rank by distance between the unrefined surface spline and natural cubic, by the CT penalty, or by their sum. The scan term combines accumulated normal drift and a penalty for local dimness relative to the banks. This is a ranking heuristic. It is neither a calibrated probability nor proof of alignment. Provide the mean errors of accepted and rejected sites for all estimators, pooled per crop. Separately compare heuristic screens. The column safe means only that the observed chord and two secants agree. The screen column also requires plausible spacing and curvature of affected edges and agreement within one fifth of a grid step with the arc proposal. The support and review groups add a contrast floor of 0.50 to the secant and screen checks respectively. For a group with no sites in a band omit that band and show the count. This can change the mix of difficulty. Do not infer that a higher retained-site score is an improvement unless the two methods see the same sites.
+
+## Wider predeclared replication
+
+The first comparison includes just two patches per scroll. A second comparison asks if the geometry works away from the chosen regions, including the eight-column width from ScrollPrize/villa issue 2923. Use all complete non-overlapping square tiles of side 11 for width 5 and side 14 for width 8, starting at row and column zero of the same three input meshes. Exclude any tile touching either previously selected crop and all incomplete tiles. The two widths use different lattices and may overlap each other. Use the centered gap in both directions. Retain all other tiles, including unusual curvature or scale. Count any degenerate cases explicitly. Compare the spacing fit, unrefined fit, arc, two-point Hermite, linear and natural cubic on all sites, consistent rows and screened rows. Each nonempty band receives equal weight. Each scroll and width is reported separately. This large sample is still a small number of correlated source surfaces. It contains no known physical tears, winding labels or independent annotation of sheet identity.
+
+## Interpretation
+
+To warrant a public tool, look for lower average error than the arc control on both evaluation scrolls and evidence of improved large-error counts on the broad check. A large increase in extreme errors or reversals is a reason to narrow publication to a conservative, review-only workflow or withhold. Show a damaging case as well as the central result. No automated publication, full-mesh repair, letter reading or payout is implied by these experiments.

@@ -1,0 +1,420 @@
+{
+  "samples": {
+    "PHerc0009B_a": {
+      "bend": 1.176,
+      "blocks": [
+        {
+          "bytes": 2097152,
+          "sha256": "c010da68372ab4158bab9b7bffe10b48e804be83c6e568c49ff8206565359887",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/36/28/49"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "64e6b7dde369fe942f083ad45a1310caadf2f7db36576110a35de78c75974278",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/36/28/50"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "b33906b5d3d01a49e536143cddb890db8b5e7514b06fd26b0b0909500d8983c8",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/37/28/49"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "81f028bfc1f23e44d3ba0097da889a6663dd6f5084901c9ac05c24975866aba5",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/37/28/50"
+        }
+      ],
+      "blocks_xyz": [
+        2,
+        1,
+        2
+      ],
+      "margin": 22.3,
+      "nodes_rc": [
+        11,
+        11
+      ],
+      "origin_xyz": [
+        6272,
+        3584,
+        4608
+      ],
+      "scroll": "PHerc0009B",
+      "shape_zyx": [
+        256,
+        128,
+        256
+      ],
+      "spacing_vx": 20.0,
+      "start_rc": [
+        77,
+        32
+      ],
+      "voxel_um": 8.64,
+      "xyz_sha256": "c511311940499185d6a8d2ec6991b1f56302047ee6a01b59e498b5ad118151bd"
+    },
+    "PHerc0009B_b": {
+      "bend": 4.932,
+      "blocks": [
+        {
+          "bytes": 2097152,
+          "sha256": "1df6ed4775920c88870082bb751ec2b8d4a5229c62066f46a98aebabbb37e027",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/33/29/25"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "f6bfd9ac4adad2ee52016f78dfffe1f7fbbc3611cddf3744b872ac95c84e01a8",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/33/29/26"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "c9d3b217343bea57c437ce483f191db6fcace9a57f093859111c7212b118333d",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/34/29/25"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "2c325456252fcce9677a6f264ecfd104ff23cc4e3b0f6d91409d3d7f9e79db49",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/34/29/26"
+        }
+      ],
+      "blocks_xyz": [
+        2,
+        1,
+        2
+      ],
+      "margin": 19.89,
+      "nodes_rc": [
+        11,
+        11
+      ],
+      "origin_xyz": [
+        3200,
+        3712,
+        4224
+      ],
+      "scroll": "PHerc0009B",
+      "shape_zyx": [
+        256,
+        128,
+        256
+      ],
+      "spacing_vx": 20.0,
+      "start_rc": [
+        57,
+        189
+      ],
+      "voxel_um": 8.64,
+      "xyz_sha256": "f2c3c39c1abcde8577ad0ce0b77aec58fa8faa21efe37629cf1fbe40ea1f927b"
+    },
+    "PHerc0139_a": {
+      "bend": 1.803,
+      "blocks": [
+        {
+          "bytes": 2097152,
+          "sha256": "9f2cc1a9261f66b3d991b2446e4cc8ff1f378d91c57026aad7c4681b1eccdebe",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/57/34/26"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "53795598caa4e9c45e6490c54c52f1b6e023812b55ed5e314338d21f42a2a6f4",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/57/34/27"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "3f59a3f51dcd5ea01f072be6e5d3565f2cd3c7356ec1ae19ee8cfb3b88a0245b",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/58/34/26"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "3df73df1964c8dad33ad83172a33ff0f0e61b819a9167072c4b9d8ee2fcc5590",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/58/34/27"
+        }
+      ],
+      "blocks_xyz": [
+        2,
+        1,
+        2
+      ],
+      "margin": 18.69,
+      "nodes_rc": [
+        11,
+        11
+      ],
+      "origin_xyz": [
+        3328,
+        4352,
+        7296
+      ],
+      "scroll": "PHerc0139",
+      "shape_zyx": [
+        256,
+        128,
+        256
+      ],
+      "spacing_vx": 19.99999970197678,
+      "start_rc": [
+        305,
+        221
+      ],
+      "voxel_um": 9.362,
+      "xyz_sha256": "479fca037c855c109e9670b9de304195653d137250b919f74944ae25b264ccfd"
+    },
+    "PHerc0139_b": {
+      "bend": 17.042,
+      "blocks": [
+        {
+          "bytes": 2097152,
+          "sha256": "a6a900c074c4d2819d1af784be5e9d494b17ae948f7249faec4f9b41c0541ecf",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/58/29/17"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "fe243cdaecb68703165554a52cd789e17c31b173b3e820b325675a1a5eead4d6",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/58/30/17"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "a6e5872a70c96d77220d68fcfbda97dd1b886acb61b930f4fd81b3704a5c267c",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/59/29/17"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "f898c530eb9f7f3df6a957be6abe2d8aa1dc90360d8cfec7fb004dcb3f090010",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/59/30/17"
+        }
+      ],
+      "blocks_xyz": [
+        1,
+        2,
+        2
+      ],
+      "margin": 16.53,
+      "nodes_rc": [
+        11,
+        11
+      ],
+      "origin_xyz": [
+        2176,
+        3712,
+        7424
+      ],
+      "scroll": "PHerc0139",
+      "shape_zyx": [
+        256,
+        256,
+        128
+      ],
+      "spacing_vx": 19.99999970197678,
+      "start_rc": [
+        306,
+        295
+      ],
+      "voxel_um": 9.362,
+      "xyz_sha256": "59bc750c7c87fef08e18e5b4ed78e0eb03b92b15b8e59efd7a35e2ec8acc8b22"
+    },
+    "PHerc0841_a": {
+      "bend": 1.961,
+      "blocks": [
+        {
+          "bytes": 2097152,
+          "sha256": "804446fd0a321bfca4ad18f04c7a2627f63427c44a3df0cc813e8debc2572a4a",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/107/28/32"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "9bbc6e15125c9a6647a57a049dc346af539d020650eda437702ad0db33d48698",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/107/29/32"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "79128b69f2a7df09f2cceb38ed37d05959490a8a0a8fb47ffa300b5d85c5390a",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/28/32"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "dfe974a84cbbd2c741a0eb11da61c1d63cc4d305a5d7984e3f9152265956afeb",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/29/32"
+        }
+      ],
+      "blocks_xyz": [
+        1,
+        2,
+        2
+      ],
+      "margin": 13.39,
+      "nodes_rc": [
+        11,
+        11
+      ],
+      "origin_xyz": [
+        4096,
+        3584,
+        13696
+      ],
+      "scroll": "PHerc0841",
+      "shape_zyx": [
+        256,
+        256,
+        128
+      ],
+      "spacing_vx": 20.0,
+      "start_rc": [
+        59,
+        140
+      ],
+      "voxel_um": 9.366,
+      "xyz_sha256": "4e8fd72fdec114ec1a2b530c0b6ee9ccf60f18d2cdf08cd656e0a08f5ca4bf16"
+    },
+    "PHerc0841_b": {
+      "bend": 5.503,
+      "blocks": [
+        {
+          "bytes": 2097152,
+          "sha256": "00465ab37d2f9d6f9785ecbfba6898637930b4ced8498379e0aa376d36d35775",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/20/16"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "254c28270cff7a5bfb602df56115893ca05e8aa062ef00f8e9edba684fcfe0eb",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/21/16"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "f2d9744b04194b7c38b374561e8546edf10f4f523b54408da3f85185234a432d",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/20/16"
+        },
+        {
+          "bytes": 2097152,
+          "sha256": "6c8a0cb62ba6fd8e57ba4d1a7d03edde1726aa49a83f741d8cc7e762d74feae9",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/21/16"
+        }
+      ],
+      "blocks_xyz": [
+        1,
+        2,
+        2
+      ],
+      "margin": 12.12,
+      "nodes_rc": [
+        11,
+        11
+      ],
+      "origin_xyz": [
+        2048,
+        2560,
+        14464
+      ],
+      "scroll": "PHerc0841",
+      "shape_zyx": [
+        256,
+        256,
+        128
+      ],
+      "spacing_vx": 20.0,
+      "start_rc": [
+        117,
+        11
+      ],
+      "voxel_um": 9.366,
+      "xyz_sha256": "dc93136b9e5d4a8fc2bb9340c016a554777ded49a7c8b638de48d66c6908ac1c"
+    }
+  },
+  "sources": {
+    "PHerc0009B": {
+      "meta.json": {
+        "bytes": 290,
+        "sha256": "6153bc7b16ecc5302ca7d303f5ef28b322fde3ba215bc23a02f83d84bf80e19f",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/segments/20250510172639/mesh/20250510172639-on-20250521125136-8.64um.tifxyz/meta.json"
+      },
+      "x.tif": {
+        "bytes": 210874,
+        "sha256": "dc221861efd7f84d93c652b2b3f07fb4ab2b8e7067b0cee2a5481893887bf15a",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/segments/20250510172639/mesh/20250510172639-on-20250521125136-8.64um.tifxyz/x.tif"
+      },
+      "y.tif": {
+        "bytes": 210874,
+        "sha256": "2ab7251ef69c9a44619a98ef569a6244076deac0b47dae2097a8fe2ae5665982",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/segments/20250510172639/mesh/20250510172639-on-20250521125136-8.64um.tifxyz/y.tif"
+      },
+      "z.tif": {
+        "bytes": 210874,
+        "sha256": "960209c25164d26c9340691fc1453969627aebcbb077503babdaea4781b7d896",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/segments/20250510172639/mesh/20250510172639-on-20250521125136-8.64um.tifxyz/z.tif"
+      },
+      "zarray.json": {
+        "bytes": 238,
+        "sha256": "a50eabbfabd23a0c46aa0884125087c3d62e8487549d8ab3e61ae677c2a9d4ee",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/.zarray"
+      },
+      "zattrs.json": {
+        "bytes": 3018,
+        "sha256": "97e968dbbf11cc856dc57648aaaa9e6cade5e6575472dcfdeac7cfa50f546dd9",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/.zattrs"
+      }
+    },
+    "PHerc0139": {
+      "meta.json": {
+        "bytes": 415,
+        "sha256": "f5f367e36f64ea0bda614923c7b620ccc06f2045467a8ad13bd5a8198d08500a",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz/meta.json"
+      },
+      "x.tif": {
+        "bytes": 495174,
+        "sha256": "ff1f6aad64f3c29194f78b627aec196b534f4746d8cdae240aba9f8ae4fe36fe",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz/x.tif"
+      },
+      "y.tif": {
+        "bytes": 495174,
+        "sha256": "a6850b1923ac23892bfc1e6da5f3aa55680d58e4f6662380564fbc4b5d64d370",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz/y.tif"
+      },
+      "z.tif": {
+        "bytes": 495174,
+        "sha256": "f4b958977c488b6e163c528f43ad04d78328c6ba4fd0e6a6807336fcc9e61625",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz/z.tif"
+      },
+      "zarray.json": {
+        "bytes": 239,
+        "sha256": "562679cffc09a94b7342a38c37e49f433a4dfa6e3c93b7599dbeaec791186a35",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/.zarray"
+      },
+      "zattrs.json": {
+        "bytes": 3018,
+        "sha256": "97e968dbbf11cc856dc57648aaaa9e6cade5e6575472dcfdeac7cfa50f546dd9",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/.zattrs"
+      }
+    },
+    "PHerc0841": {
+      "meta.json": {
+        "bytes": 282,
+        "sha256": "cd1cb9722578a2fa2af59e3e32b0fdf1a6a9dc154d2169211e5884f9a2a43e5a",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/meta.json"
+      },
+      "x.tif": {
+        "bytes": 201006,
+        "sha256": "e9ecdbe1481d9d50303cefe51d83e65dfa129f32e9921a4d28adc5b689326b9e",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/x.tif"
+      },
+      "y.tif": {
+        "bytes": 201006,
+        "sha256": "ba2567e70adfa7a12b72448aa3b39f176a4156896085b429938e491507eff97f",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/y.tif"
+      },
+      "z.tif": {
+        "bytes": 201006,
+        "sha256": "14a84cadd3a2216b0a32b3d3cc3852877f17a73c3564041779b95d5496c50762",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/z.tif"
+      },
+      "zarray.json": {
+        "bytes": 239,
+        "sha256": "85082292fa204f738d1bc452ab78fdf31a0ca12e9cb192e01b3b5e0e1a0c3a0f",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/.zarray"
+      },
+      "zattrs.json": {
+        "bytes": 3018,
+        "sha256": "97e968dbbf11cc856dc57648aaaa9e6cade5e6575472dcfdeac7cfa50f546dd9",
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/.zattrs"
+      }
+    }
+  }
+}

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>A gap in the papyrus · CT review</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f3ed;--ink:#122d2c;--muted:#536763;--accent:#076652;--rule:#c9cfc7;--night:#102425;--gold:#ffd269;--sheet:#4bf1d0;--arc:#ff9377;--true:#bfafff;}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+h1,h2,p,figure{margin:0}h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.035em}h1{font-size:clamp(36px,4.1vw,55px);line-height:1.04}h2{font-size:30px;line-height:1.16}
+main{max-width:1192px;padding:24px 32px 42px;margin:auto}
+header,.nav,.row,.lead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule);padding-bottom:15px}
+.brand,.sub,.coord,.tag,.cap,select,.num{font:600 12px/1.4 ui-monospace,"SFMono-Regular",Menlo,monospace;letter-spacing:.04em}
+.brand,.sub,.cap,.tag{text-transform:uppercase}.brand{display:flex;align-items:center;gap:10px;letter-spacing:.1em}
+.sub,.coord{color:var(--muted)}.nav{gap:7px}button,select{color:var(--ink);background:transparent;border:1px solid #94a6a0;border-radius:6px;min-height:39px;padding:8px 13px;cursor:pointer}button{line-height:1.3;font-family:inherit;font-size:14px;font-weight:600}button:hover,select:hover{background:#e1e9e1}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #c9502a;outline-offset:3px}button:disabled{opacity:.46;cursor:default}
+select{width:min(288px,63vw);font-size:13px}button.arrow{min-width:41px;font-size:18px;padding:6px 10px}
+.lead{margin:22px 0 19px;align-items:end}.intro{max-width:540px;color:var(--muted);font-size:15px}
+#stage{display:grid;gap:28px;grid-template-columns:minmax(330px,1.07fr) 1fr;align-items:start}
+.panel{background:var(--night);color:#e8f0eb;border-radius:12px;padding:16px 18px;min-width:0}
+.panel .row{gap:6px}.panel .cap{color:#c3d0c9;font-size:11px}.panel canvas{display:block;max-width:100%;margin:12px auto 14px;width:min(100%,490px);aspect-ratio:1;cursor:crosshair;border:1px solid #3e5353}
+.panel button{color:#dfede9;border-color:#49706a;font-size:12px;padding:6px 9px;min-height:32px}.panel button:hover,.panel button.active{background:#27514d;border-color:#64ad9e;color:white}
+#planes,.compact{display:flex;align-items:center;gap:5px}
+.legend{font-size:12px;color:#d6e4df;display:flex;flex-wrap:wrap;gap:5px 11px;min-height:18px}
+.legend span:before{content:"";display:inline-block;width:16px;height:3px;vertical-align:middle;margin-right:5px;background:var(--key)}
+.legend span.dash:before{background:repeating-linear-gradient(90deg,var(--key) 0 4px,transparent 4px 6px)}
+aside{padding:4px 0 0}#spec{font:500 20px ui-monospace,monospace;letter-spacing:-.02em}.tag{background:#efe7d0;color:#77551b;border-radius:4px;padding:4px 8px;font-size:11px}.tag.masked{background:#dce9e1;color:#23564a}.coord{margin:7px 0 13px;line-height:1.65}
+.info{margin:14px 0 12px;font-size:15px}.question{border-top:1px solid var(--rule);margin-top:17px;padding-top:18px}.question p{color:#415650;margin-top:7px;font-size:15px}
+.range{margin:18px 0 15px}.range label{font-size:13px;font-weight:600}input[type=range]{accent-color:var(--accent);width:100%;display:block;margin:12px 0}output{font:13px ui-monospace,monospace}
+.action{background:var(--accent);color:white;border-color:var(--accent);min-height:44px;padding:10px 17px}.action:hover{background:#074d3d;border-color:#074d3d}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+#insight{padding:11px 14px;margin:15px 0 10px;border-left:3px solid var(--accent);background:#e4ece2;font-size:14px}
+#insight.warn{border-color:#a5572b;background:#f6e8da}
+#insight p{margin-top:3px;font-size:14px;color:inherit}
+#comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px;margin:14px 0 10px}
+#comparison button{padding:9px 10px;text-align:left;background:#fbfbf6}
+#comparison .num{font-size:19px;display:block;margin:5px 0 0;font-weight:500;letter-spacing:-.05em}
+#comparison .active{border-color:#075a49;box-shadow:inset 0 0 0 1px #075a49;background:#e7efe8}
+.note{font-size:13px;color:var(--muted);margin-top:12px}.note b{color:var(--ink)}
+#surfaces{border-top:1px solid var(--rule);margin-top:25px;padding-top:23px}
+#surfacegrid,.plates{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:12px;margin-top:15px}
+.thumb{padding:12px 13px 10px;background:var(--night);border-radius:8px;color:#e6eee8;display:flex;flex-direction:column}
+.thumb canvas{max-width:100%;display:block;margin:auto;width:100%;align-self:center}
+figcaption{font-size:13px;line-height:1.3;display:flex;align-items:center;justify-content:space-between;gap:4px;margin-bottom:10px}
+#legendhelp,footer{font-size:13px;color:var(--muted);line-height:1.55}footer{margin-top:23px;padding-top:14px;border-top:1px solid var(--rule)}footer p{max-width:950px;margin:6px 0}
+a{color:#076652}summary{font-weight:600;cursor:pointer}details{margin:10px 0}
+[hidden]{display:none!important}
+#plateview{max-width:1360px;margin:0 auto;padding:32px 42px}#plateview hr{border:none;border-top:1px solid var(--rule);margin:13px 0}
+#plateview .thumb canvas{width:100%;margin:4px 0}#plateview .thumb{justify-content:space-between;align-items:stretch}
+#plateview .pair{display:flex;align-items:center;background:#0b1918;justify-content:center}
+#plateview .pair canvas{height:250px;width:100%;object-fit:contain}
+#plateview h2{font-size:38px}#plateview figcaption{font-size:17px;font-weight:600;margin-bottom:6px}#plateview .note{font-size:15px}
+#plateview .frame{font-size:11px;letter-spacing:.04em;color:#c2d9cf;display:block;margin:8px 0 3px}
+@media(max-width:860px){main{padding:20px}#stage{grid-template-columns:1fr;gap:18px}.intro{max-width:none}.lead{gap:10px}.panel canvas{max-width:470px}.panel{padding:14px}.nav{width:100%;justify-content:flex-start}.nav select{width:auto;max-width:70vw;flex:1}.question{margin-top:10px;padding-top:14px}#surfacegrid{grid-template-columns:1fr 1fr}.thumb{padding:9px}.legend{font-size:11px}}
+@media(max-width:440px){main{padding:15px 13px}.brand{font-size:11px}.lead{margin:18px 0 14px}.panel .cap{font-size:10px}.intro{font-size:14px}.question h2{font-size:26px}#surfacegrid{gap:6px}.thumb{padding:6px}.thumb figcaption{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg width="34" height="28" viewBox="0 0 34 28" fill="none" stroke="#076652" stroke-width="2" aria-hidden="true"><path d="M2 6Q14 -1 23 6T33 6M2 13Q12 7 20 13T33 13M2 20Q9 16 14 18M21 21Q28 26 33 20"/><path d="M15 18L20 20" stroke="#bf682b" stroke-dasharray="2,1"/></svg>Papyrus / surface review</div>
+<div class="nav"><button class="arrow" id="prev" aria-label="Previous chart">←</button><select aria-label="Choose a chart" id="case"></select><button class="arrow" id="next" aria-label="Next chart">→</button></div>
+</header>
+<div class="lead"><h1>A gap in the papyrus</h1><p class="intro">Where does this layer continue? Inspect the X-ray slice before viewing either reconstruction. Your mark stays on this device.</p></div>
+<div id="stage">
+<section class="panel" aria-label="Native CT section">
+<div class="row"><span id="xy" class="cap"></span><div id="planes"><button data-slice="0">−15</button><button data-slice="1">Center</button><button data-slice="2">+15</button></div></div>
+<canvas id="section" width="768" height="768" tabindex="0" role="img" aria-label="XY cross-section. Gold lines mark observed mesh segments. Move the marker with the slider below."></canvas>
+<div class="row"><div class="legend" id="legend"></div><button id="hide">Hide traces</button></div>
+</section>
+<aside>
+<div class="row"><span id="spec"></span><span id="type" class="tag"></span></div>
+<div id="coord" class="coord"></div>
+<p id="context" class="info"></p>
+<div class="question" id="blind">
+<h2>Trace the layer first</h2>
+<p id="hint">Follow the two gold edges into the opening. Select where the papyrus crosses the dotted guide, or move the marker with the slider.</p>
+<div class="range" id="chooser"><div class="row"><label for="mark">Your crossing</label><output id="chosen" for="mark">No mark yet</output></div><input id="mark" min="-28" max="28" value="0" step=".25" type="range" aria-label="Position along dotted guide in voxels"></div>
+<div class="actions"><button class="action" id="reveal">Reveal both methods</button><button id="clear">Clear mark</button></div>
+<p class="note">A dark line could be a tear or a neighboring layer. If there is no convincing path, leave the guide unmarked.</p>
+</div>
+<div id="after" hidden>
+<div id="insight" role="status"></div>
+<div class="row"><span class="sub" id="measure"></span><button id="together">Show all</button></div>
+<div id="comparison"></div>
+<div id="details" class="note"></div>
+<div class="actions"><button id="reset">Look again</button><button id="advance" class="action">Next opening →</button></div>
+</div>
+</aside>
+</div>
+<section id="surfaces" hidden>
+<div class="row"><h2>On the surface</h2><span class="sub">One intensity scale · one grid</span></div>
+<div id="surfacegrid"></div>
+<p class="note" id="legendhelp">The blank area includes triangles touching a missing node. Panels use the same X-ray volume, triangle diagonal and gray levels. Compare the continuity of the fibers and the matching XY section before using a proposal.</p>
+</section>
+<footer>
+<details><summary>How to read this comparison</summary>
+<p>The gold line shows intersections of the measured triangles with one native XY slice. The interrupted section uses a circular Hermite curve in each direction or a two-dimensional surface with local edge-length refinement. The guard checks shape and disagreement. A pass still requires human review.</p>
+<p>The dotted guide bisects the visible opening. Marker distances are measured along that guide in native voxels. Because the comparison is two-dimensional, a difference on this line need not equal the three-dimensional error. There is no correct answer available for real gaps. No identity, response or telemetry is collected.</p>
+<p>Masked examples hide known points before fitting. Their reference is the published chart, which can itself miss the sheet. All panels use native coordinates, trilinear CT sampling, two triangles per grid cell and a shared display window of 20–195. Outside the downloaded XY field the background is blank. The scale bar spans 20 native voxels.</p>
+</details>
+<p id="credit"></p><p id="license" hidden>Source and derived scan views under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a>. Views are cropped, windowed, sampled on surfaces and annotated. <a href="https://scrollprize.org/data" rel="noreferrer">Data guide and credits</a>.</p>
+<p>Yev Marusenko · Developed with OpenAI Codex · Local review only</p></footer>
+</main>
+<div id="plateview" hidden></div>
+<script type="application/json" id="data">__VOLUME_DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data=JSON.parse($("data").textContent);
+const cases=data.cases;
+let index=0, plane=1, mark=null, shown=false, active="all", traces=true;
+const labels={known:"Observed",arc:"Arc",sheet:"Sheet",reference:"Reference",mark:"Your mark",guide:"Guide"};
+const colors={known:"#ffd269",arc:"#ff9377",sheet:"#4bf1d0",reference:"#c1b3ff",mark:"#fff",guide:"#fff"};
+const box=$("section");
+const make=(e,t,k)=>{const node=document.createElement(e);if(t!=null)node.textContent=t;if(k)node.className=k;return node};
+const signed=x=>(x>0?"+":"")+x.toFixed(2);
+const word=($id,t)=>{$($id).textContent=t};
+function drawData(canvas,source,skip=null,crop=null){
+ const g=canvas.getContext("2d");
+ const raw=atob(source.d), mask=skip?atob(skip.d):null;
+ const tmp=make("canvas");tmp.width=source.w;tmp.height=source.h;
+ const t=tmp.getContext("2d"), out=t.createImageData(source.w,source.h);
+ const [x,y,w,h]=crop||[0,0,source.w,source.h];
+ for(let i=0;i<raw.length;i++){
+   const k=4*i,v=(raw.charCodeAt(i)-20)*255/175;
+   const a=i%source.w,b=Math.floor(i/source.w);
+   const inside=a>=x && b>=y && a<x+w && b<y+h;
+   if(!inside){out.data.set([14,31,31,255],k)}
+   else if(mask && mask.charCodeAt(i)){
+     const shift=(a+b)%9<2?18:0;
+     out.data.set([18+shift,42+shift,43+shift,255],k)
+   }else{
+     out.data[k]=out.data[k+1]=out.data[k+2]=v;
+     out.data[k+3]=255;
+   }
+ }
+ t.putImageData(out,0,0);
+ g.setTransform(1,0,0,1,0,0);
+ g.imageSmoothingEnabled=true;
+ g.drawImage(tmp,0,0,canvas.width,canvas.height);
+ return g
+}
+function section(canvas,frame,which,hide,pick,withGuide=true) {
+ const g=drawData(canvas,frame.view,null,frame.bounds), s=canvas.width/frame.view.w;
+ g.save();g.setTransform(s,0,0,s,s/2,s/2);
+ g.lineCap="round";g.lineJoin="round";
+ const seg=(a,b)=>{g.moveTo(...a);g.lineTo(...b)};
+ function stroke(rgb,width,dash=[]){
+    g.setLineDash(dash);g.lineWidth=width+0.8;g.strokeStyle="rgba(10,19,21,.65)";g.stroke();
+    g.lineWidth=width;g.strokeStyle=rgb;g.stroke();g.setLineDash([]);
+ }
+ const guide=t=>frame.guide[0].map((n,i)=>n+t*frame.guide[1][i]);
+ if(!hide){
+   if(frame.guide && withGuide){
+     g.beginPath();seg(guide(-28),guide(28));stroke("#f8fbfa",.45,[.45,1.4]);
+   }
+   for(const k of ["known","reference","arc","sheet"]){
+     if(!frame.lines[k] || (k!=="known" && which!=="all" && which!==k))continue;
+     g.beginPath();frame.lines[k].forEach(([a,b])=>seg(a,b));
+     const dash=which==="all"?(k==="arc"?[3,2.6]:k==="sheet"?[1,1.9]:[]):[];
+     stroke(colors[k],k==="known"?1.15:1.03,dash);
+   }
+   if(pick!==null && frame.guide){
+     const [x,y]=guide(pick);
+     g.beginPath();g.arc(x,y,2.8,0,Math.PI*2);stroke("#fff",.95);
+     g.beginPath();g.arc(x,y,.55,0,Math.PI*2);g.fillStyle="white";g.fill()
+   }
+ }
+ g.fillStyle="rgba(9,27,30,.8)";g.fillRect(5,173,33,13.5);
+ g.fillStyle="#fff";g.font="4.5px monospace";g.fillText("20 voxels",9,179);
+ g.beginPath();seg([10,182.8],[30,182.8]);stroke("#fff",1.05);
+ g.restore();
+}
+function panelCanvas(){
+ const c=make("canvas");c.width=c.height=768;return c
+}
+function flat(s,k){
+ const content=s.strips[k==="known"?"sheet":k];
+ const c=make("canvas");c.width=content.w*3;c.height=content.h*3;
+ c.setAttribute("role","img");c.setAttribute("aria-label",labels[k]+" surface sampled from the CT scan");
+ drawData(c,content,k==="known"?s.maskData:null);return c
+}
+function caption(k,s) {
+ const el=make("figcaption");
+ const label=make("b",labels[k]);label.style.color=colors[k];el.append(label);
+ if(s.mae[k]!==undefined)el.append(make("span",s.mae[k].toFixed(2)+" vx"));
+ return el
+}
+function shownSurfaces(s){
+ const grid=$("surfacegrid");grid.replaceChildren();
+ grid.style.setProperty("--columns",s.strips.reference?4:3);
+ for(const k of ["known",...Object.keys(s.strips)]){
+    const fig=make("figure",null,"thumb");fig.append(caption(k,s),flat(s,k));grid.append(fig)
+ }
+ word("legendhelp","Hatching marks triangles that touch missing nodes. The panels use one CT volume and display scale. Check fiber continuity here and in the XY slice."+(s.strips.reference?" Values above the views give mean absolute normal error across the hidden grid nodes, in voxels.":""))
+}
+function updatePlot(){
+ const v=cases[index], frame=v.frames[plane];
+ section(box,frame,shown?active:"known",!traces,mark);
+ word("xy","XY · Z "+frame.z.toLocaleString("en-US"));
+ document.querySelectorAll("[data-slice]").forEach((b,i)=>{
+   b.classList.toggle("active",i===plane);b.setAttribute("aria-pressed",i===plane);
+ });
+ word("hide",traces?"Hide traces":"Show traces");
+ word("chosen",mark===null?"No mark yet":signed(mark)+" vx");
+ $("mark").value=mark===null?0:mark;
+ $("clear").disabled=mark===null;
+ $("legend").replaceChildren();
+ const items=["known"];
+ if(!shown && frame.guide)items.push("guide");
+ if(shown)items.push(...Object.keys(frame.hits).filter(k=>active==="all"||active===k));
+ if(mark!==null)items.push("mark");
+ if(traces)for(const k of items){
+    const s=make("span",labels[k],k==="guide" || (shown && active==="all" && (k==="arc"||k==="sheet"))?"dash":"");
+    s.style.setProperty("--key",colors[k]);$("legend").append(s);
+ }
+ if(!traces)word("legend","Raw CT · overlays hidden");
+ if(shown) {
+    for(const c of $("comparison").children){c.classList.toggle("active",c.dataset.key===active);c.setAttribute("aria-pressed",c.dataset.key===active)}
+    $("together").disabled=active==="all"
+ }
+}
+function result(){
+ const s=cases[index], f=s.frames[plane], real=!s.strips.reference;
+ const hasMark=mark!==null && f.guide!==null;
+ $("insight").className=s.status==="Hold"?"warn":"";
+ $("insight").replaceChildren(make("b",s.status==="Hold"?"Hold for manual review":"Inspect the proposed surface"));
+ const reason=s.flags.length?s.flags.join(". ")+".":"The geometry checks passed. The algorithm cannot identify a physical tear or a different winding.";
+ $("insight").append(make("p",reason));
+ word("measure",hasMark?"Distance from your mark · vx":f.guide?"Position on guide · vx":"Section overlays");
+ const comp=$("comparison");comp.replaceChildren();
+ for(const k of Object.keys(f.hits)){
+   const val=f.hits[k];
+   const b=make("button",labels[k]);
+   b.dataset.key=k;
+   b.append(make("span",!f.guide?"View":hasMark?Math.abs(val-mark).toFixed(2):signed(val),"num"));
+   b.onclick=()=>{active=k;traces=true;updatePlot()};
+   comp.append(b)
+ }
+ const expl=real?"There is no recorded position inside this gap. Agreement cannot tell us which path is correct.":"Reference shows the coordinates withheld from both fits. Even a known trace may cross a void.";
+ $("details").replaceChildren(make("b","Maximum separation across the "+s.n+" nodes is "+s.delta.toFixed(2)+" voxels. "),document.createTextNode(expl+" Select a method to isolate its line."));
+ shownSurfaces(s)
+}
+function reset(keepPlane=false) {
+ const s=cases[index];
+ if(!keepPlane)plane=1;
+ shown=false;mark=null;active="all";traces=true;
+ $("case").value=index;
+ const masked=!!s.strips.reference;
+ word("spec",s.name);
+ word("type",masked?"Masked test":"Real gap");$("type").classList.toggle("masked",masked);
+ word("coord","Row "+s.rc[0]+" · Column "+s.rc[1]+" · "+s.n+" missing nodes · "+s.um.toFixed(3)+" µm/voxel");
+ word("context",s.context);
+ $("blind").hidden=false;$("after").hidden=$("surfaces").hidden=true;
+ $("chooser").hidden=!s.frames[plane].guide;
+ word("hint",s.frames[plane].guide?"Follow the gold edges into the opening. Choose a point on the dotted guide, or use the slider to mark where the layer continues.":"The measured edges do not define a single crossing on this slice. Inspect the shape or choose another plane.");
+ $("advance").hidden=cases.length<2;
+ updatePlot()
+}
+function jump(n){index=(n+cases.length)%cases.length;reset()}
+function choose(x){if(shown||!cases[index].frames[plane].guide)return;
+ mark=Math.max(-28,Math.min(28,Math.round(4*x)/4));traces=true;updatePlot()}
+$("clear").onclick=()=>{mark=null;updatePlot()};
+$("mark").oninput=e=>choose(+e.target.value);
+$("mark").onclick=e=>choose(+e.target.value);
+$("prev").onclick=()=>jump(index-1);
+$("next").onclick=$("advance").onclick=()=>{jump(index+1);window.scrollTo(0,0)};
+$("case").onchange=e=>jump(+e.target.value);
+$("reset").onclick=()=>reset(true);
+$("hide").onclick=()=>{traces=!traces;updatePlot()};
+$("together").onclick=()=>{active="all";traces=true;updatePlot()};
+$("reveal").onclick=()=>{shown=true;traces=true;$("blind").hidden=true;$("after").hidden=$("surfaces").hidden=false;result();updatePlot();$("comparison").firstChild.focus({preventScroll:true})};
+document.querySelectorAll("[data-slice]").forEach((b,i)=>b.onclick=()=>{
+ if(i===plane)return;
+ plane=i;mark=null;
+ if(shown){result();updatePlot()}else reset(true)
+});
+box.addEventListener("click",e=>{
+ if(shown)return;
+ const f=cases[index].frames[plane];
+ if(!f.guide)return;
+ const rect=box.getBoundingClientRect();
+ const pt=[(e.clientX-rect.left)/rect.width*f.view.w-.5,(e.clientY-rect.top)/rect.height*f.view.h-.5];
+ const [a,u]=f.guide;
+ choose((pt[0]-a[0])*u[0]+(pt[1]-a[1])*u[1])
+});
+box.addEventListener("keydown",e=>{
+ if(!shown && ["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key)){
+   e.preventDefault();choose((mark||0)+(e.key==="ArrowRight"||e.key==="ArrowDown" ? .25 : -.25));
+ }
+});
+function plate(i){
+ const s=cases[i];
+ const ref=!!s.strips.reference;
+ document.querySelector("main").hidden=true;
+ const view=$("plateview");view.hidden=false;
+ const cap=make("div",null,"row");
+ cap.append(make("span","Papyrus / "+(ref?"Masked comparison":"Natural opening"),"brand"),make("span",s.name+"   ·   r"+s.rc[0]+"  c"+s.rc[1]+"   ·   Z "+s.frames[1].z,"coord"));
+ view.append(cap,make("hr"));
+ const title=make("div",null,"row");
+ title.append(make("h2",ref?"Where the chart was hidden":"Two proposals for the same gap"),make("span",s.status+"  /  "+s.n+" nodes","tag"));
+ view.append(title,make("p",s.context,"note"));
+ const grid=make("div",null,"plates");
+ grid.style.setProperty("--columns",ref?4:3);
+ for(const k of ["known",...Object.keys(s.strips)]){
+    const fig=make("figure",null,"thumb");fig.append(caption(k,s));
+    const c=panelCanvas();section(c,s.frames[1],k,false,null,false);
+    const pair=make("div",null,"pair");
+    pair.append(flat(s,k));
+    fig.append(make("span","XY CROSS-SECTION","frame"),c,make("span","FLATTENED SURFACE","frame"),pair);
+    grid.append(fig)
+ }
+ const m=ref?"Numbers give mean absolute error along the reference normals.":"The missing positions are unknown. Both proposed surfaces require inspection.";
+ view.append(grid,make("p","Gold marks observed edges. "+m+" The maximum distance between proposals is "+s.delta.toFixed(2)+" voxels.","note"));
+ if(data.example)view.append(make("p","Vesuvius Challenge · CT Scans of Herculaneum Papyri · CC BY-NC 4.0 · Cropped, resampled and annotated · Full credits in DATA.md","note"));
+}
+for (const [i,c] of cases.entries()){
+ const opt=make("option",String(i+1).padStart(2,"0")+"  "+c.name+"  ·  "+(c.strips.reference?"Masked":"Real")+"  r"+c.rc[0]);
+ opt.value=i;$("case").append(opt)
+}
+word("credit",data.credit);
+$("license").hidden=!data.example;
+if(cases.length<2)document.querySelector(".nav").hidden=true;
+const match=location.hash.match(/^#(plate|case)=(\d+)$/);
+const start=match && +match[2]>=1 && +match[2]<=cases.length?+match[2]-1:0;
+if(match && match[1]==="plate"){plate(start)}else jump(start);
+</script>
+</body>
+</html>
